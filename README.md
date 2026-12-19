@@ -1,5 +1,10 @@
 # enoTech
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/enotech-wordmark-graphite.svg">
+  <img src="assets/enotech-wordmark-porcelain.svg" alt="enoTech" width="360">
+</picture>
+
 **Зажгите каждый экран.**
 
 [English](#english) · [Скачать игру](https://github.com/metravolokos/enoTech-releases/releases)
@@ -52,6 +57,24 @@ enoTech — логическая головоломка для Android, вдох
 - **Графит** — тёмное поле, мягкий рельеф и выразительная голубая подсветка активных соединений.
 
 Выберите то оформление, в котором вам приятнее играть.
+
+### Скриншоты / Screenshots
+
+#### Фарфор / Porcelain
+
+| 5 × 9 | 6 × 11 | 7 × 13 |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/small-porcelain.webp" width="220" alt="5 × 9 — porcelain"> | <img src="assets/screenshots/medium-porcelain.webp" width="220" alt="6 × 11 — porcelain"> | <img src="assets/screenshots/large-porcelain.webp" width="220" alt="7 × 13 — porcelain"> |
+| 5 × 9 · Expert | 6 × 11 · Expert | 7 × 13 · Expert |
+| <img src="assets/screenshots/smallWrap-porcelain.webp" width="220" alt="5 × 9 Expert — porcelain"> | <img src="assets/screenshots/mediumWrap-porcelain.webp" width="220" alt="6 × 11 Expert — porcelain"> | <img src="assets/screenshots/wrap-porcelain.webp" width="220" alt="7 × 13 Expert — porcelain"> |
+
+#### Графит / Graphite
+
+| 5 × 9 | 6 × 11 | 7 × 13 |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/small-graphite.webp" width="220" alt="5 × 9 — graphite"> | <img src="assets/screenshots/medium-graphite.webp" width="220" alt="6 × 11 — graphite"> | <img src="assets/screenshots/large-graphite.webp" width="220" alt="7 × 13 — graphite"> |
+| 5 × 9 · Expert | 6 × 11 · Expert | 7 × 13 · Expert |
+| <img src="assets/screenshots/smallWrap-graphite.webp" width="220" alt="5 × 9 Expert — graphite"> | <img src="assets/screenshots/mediumWrap-graphite.webp" width="220" alt="6 × 11 Expert — graphite"> | <img src="assets/screenshots/wrap-graphite.webp" width="220" alt="7 × 13 Expert — graphite"> |
 
 ## Играйте где угодно
 
@@ -133,6 +156,8 @@ Two visual themes share the same soft industrial aesthetic:
 - **Graphite** — a dark board, subtle depth and a vivid blue glow for active connections.
 
 Choose the look that feels right for you.
+
+[View all twelve screenshots](#скриншоты--screenshots).
 
 ### Play anywhere
 
