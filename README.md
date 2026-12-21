@@ -7,7 +7,7 @@
 
 **Зажгите каждый экран.**
 
-[English](#english) · [Скачать игру](https://github.com/metravolokos/enoTech-releases/releases)
+[English](#english) · [Скачать бесплатно](https://github.com/metravolokos/enoTech-releases/releases/latest) · [Лицензия](LICENSE.md#русский)
 
 Сеть разорвана, экраны погасли. В **enoTech** вам предстоит сделать так, чтобы каждый компьютер снова получил сигнал от сервера.
 
@@ -47,7 +47,7 @@ enoTech — логическая головоломка для Android, вдох
 
 Игра сравнивает ваше решение с теоретическим минимумом и присуждает от одной до пяти звёзд. После завершения партии отображается затраченное время — ещё один ориентир для тех, кто любит совершенствовать собственные результаты.
 
-Никаких временных ограничений: размышляйте в удобном темпе.
+Размышляйте в удобном темпе. В кнопке автосборки можно посмотреть, сколько ходов осталось, или запустить решение по шагам.
 
 ## Фарфор и Графит
 
@@ -82,7 +82,7 @@ enoTech — логическая головоломка для Android, вдох
 
 ## Скачать и установить
 
-enoTech предназначена для устройств с **Android 8.0 (API 26) и новее**.
+enoTech распространяется бесплатно и работает на **Android 8.0 (API 26) и новее**. [Условия использования игры](LICENSE.md#русский).
 
 1. Откройте [Releases](https://github.com/metravolokos/enoTech-releases/releases).
 2. Выберите нужную версию и скачайте APK-файл из вложений релиза (Assets).
@@ -106,7 +106,7 @@ enoTech входит в семейство **eno** вместе с аудиоп�
 
 **Light up every screen.**
 
-[Русский](#enotech) · [Download the game](https://github.com/metravolokos/enoTech-releases/releases)
+[Русский](#enotech) · [Free download](https://github.com/metravolokos/enoTech-releases/releases/latest) · [License](LICENSE.md#english)
 
 The network is down and the screens have gone dark. In **enoTech**, your challenge is to reconnect every computer to the server.
 
@@ -146,7 +146,7 @@ Connecting every computer is only part of the challenge. Try to do it in the few
 
 The game compares your solution with the theoretical minimum and awards one to five stars. Your completion time is shown at the end, giving you another way to track your progress.
 
-There is no time limit. Take as long as you need to think.
+Take as long as you need to think. Use the auto-solve button to check the minimum moves remaining or watch the game solve the puzzle step by step.
 
 ### Porcelain and Graphite
 
@@ -165,7 +165,7 @@ No internet connection is needed to solve puzzles. Your current game is saved au
 
 ### Download and install
 
-enoTech is designed for devices running **Android 8.0 (API 26) or later**.
+enoTech is free to download and runs on **Android 8.0 (API 26) or later**. [Terms of use](LICENSE.md#english).
 
 1. Open [Releases](https://github.com/metravolokos/enoTech-releases/releases).
 2. Choose a version and download its APK from the release Assets.
