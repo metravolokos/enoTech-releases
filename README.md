@@ -9,6 +9,8 @@
 
 [English](#english) · [Скачать бесплатно](https://github.com/metravolokos/enoTech-releases/releases/latest) · [Лицензия](LICENSE.md#русский)
 
+<img src="assets/raccoon.webp" align="right" width="128" alt="Енот в красном шарфе">
+
 Сеть разорвана, экраны погасли. В **enoTech** вам предстоит сделать так, чтобы каждый компьютер снова получил сигнал от сервера.
 
 enoTech — логическая головоломка для Android, вдохновлённая классическими играми о восстановлении компьютерных сетей. Здесь простые правила сочетаются с задачами, решение которых требует наблюдательности, логики и умения видеть сеть целиком.
@@ -26,11 +28,13 @@ enoTech — логическая головоломка для Android, вдох
 
 ## Ваш вызов — ваши правила
 
-**Три размера игрового поля**
+**Размеры игрового поля**
 
 | Маленькое | Среднее | Большое |
 | :---: | :---: | :---: |
 | 5 × 9 | 6 × 11 | 7 × 13 |
+
+На планшетах доступно дополнительное поле **9 × 16** с сервером в центре. Партию можно продолжить при переходе из портретного режима в альбомный и обратно.
 
 **Четыре уровня сложности**
 
@@ -60,29 +64,25 @@ enoTech — логическая головоломка для Android, вдох
 
 ### Скриншоты / Screenshots
 
-enoTech 1.0.0 для Android · enoTech 1.0.0 for Android
+<a name="tablet-screenshots"></a>
+
+#### Планшет / Tablet · 9 × 16
+
+| Вертикально / Portrait | Горизонтально / Landscape |
+| :---: | :---: |
+| <img src="assets/screenshots/tablet-portrait-1.2.webp" width="300" alt="enoTech 1.2.0 на планшете в портретном режиме / enoTech 1.2.0 in portrait tablet mode"> | <img src="assets/screenshots/tablet-landscape-1.2.webp" width="400" alt="Та же партия enoTech 1.2.0 в альбомном режиме / The same enoTech 1.2.0 puzzle in landscape"> |
 
 #### Фарфор / Porcelain
 
 | 5 × 9 | 6 × 11 | 7 × 13 |
 | :---: | :---: | :---: |
 | <img src="assets/screenshots/small-porcelain.webp" width="220" alt="5 × 9 — porcelain"> | <img src="assets/screenshots/medium-porcelain.webp" width="220" alt="6 × 11 — porcelain"> | <img src="assets/screenshots/large-porcelain.webp" width="220" alt="7 × 13 — porcelain"> |
-| 5 × 9 · Expert | 6 × 11 · Expert | 7 × 13 · Expert |
-| <img src="assets/screenshots/smallWrap-porcelain.webp" width="220" alt="5 × 9 Expert — porcelain"> | <img src="assets/screenshots/mediumWrap-porcelain.webp" width="220" alt="6 × 11 Expert — porcelain"> | <img src="assets/screenshots/wrap-porcelain.webp" width="220" alt="7 × 13 Expert — porcelain"> |
 
 #### Графит / Graphite
 
 | 5 × 9 | 6 × 11 | 7 × 13 |
 | :---: | :---: | :---: |
 | <img src="assets/screenshots/small-graphite.webp" width="220" alt="5 × 9 — graphite"> | <img src="assets/screenshots/medium-graphite.webp" width="220" alt="6 × 11 — graphite"> | <img src="assets/screenshots/large-graphite.webp" width="220" alt="7 × 13 — graphite"> |
-| 5 × 9 · Expert | 6 × 11 · Expert | 7 × 13 · Expert |
-| <img src="assets/screenshots/smallWrap-graphite.webp" width="220" alt="5 × 9 Expert — graphite"> | <img src="assets/screenshots/mediumWrap-graphite.webp" width="220" alt="6 × 11 Expert — graphite"> | <img src="assets/screenshots/wrap-graphite.webp" width="220" alt="7 × 13 Expert — graphite"> |
-
-#### Бандит / Bandit
-
-| Настройки / Settings | Автосборка / Auto-solve |
-| :---: | :---: |
-| <img src="assets/screenshots/settings-1.0.webp" width="220" alt="Настройки enoTech 1.0.0 с Бандитом и разъёмами RJ-45"> | <img src="assets/screenshots/autosolve-1.0.webp" width="220" alt="Диалог автосборки enoTech 1.0.0 с Бандитом"> |
 
 ## Играйте где угодно
 
@@ -102,7 +102,7 @@ enoTech распространяется бесплатно и работает 
 
 ## О проекте
 
-enoTech входит в семейство **eno** вместе с аудиоплеером **enoTone** и головоломкой **enoTile**. У приложений общий визуальный язык и общий маскот — енот Бандит.
+enoTech входит в семейство **eno** вместе с аудиоплеером **enoTone** и головоломкой **enoTile**. У приложений общий визуальный язык.
 
 Этот репозиторий предназначен для распространения готовых версий enoTech.
 
@@ -133,11 +133,13 @@ Each puzzle has a single correct solution that can be reached through logic. The
 
 ### Choose your challenge
 
-**Three board sizes**
+**Board sizes**
 
 | Small | Medium | Large |
 | :---: | :---: | :---: |
 | 5 × 9 | 6 × 11 | 7 × 13 |
+
+Tablets also offer a **9 × 16** board with the server at its center. You can switch between portrait and landscape mid-game and pick up where you left off.
 
 **Four difficulty levels**
 
@@ -185,7 +187,7 @@ Changes in each version are documented in the corresponding release.
 
 ### About the project
 
-enoTech is part of the **eno** family alongside the audio player **enoTone** and the puzzle game **enoTile**. They share a visual identity and a mascot — Bandit the raccoon.
+enoTech is part of the **eno** family alongside the audio player **enoTone** and the puzzle game **enoTile**. They share a visual identity.
 
 This repository distributes ready-to-install versions of enoTech.
 
