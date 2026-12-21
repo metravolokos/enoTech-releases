@@ -47,7 +47,7 @@ enoTech — логическая головоломка для Android, вдох
 
 Игра сравнивает ваше решение с теоретическим минимумом и присуждает от одной до пяти звёзд. После завершения партии отображается затраченное время — ещё один ориентир для тех, кто любит совершенствовать собственные результаты.
 
-Размышляйте в удобном темпе. В кнопке автосборки можно посмотреть, сколько ходов осталось, или запустить решение по шагам.
+Размышляйте в удобном темпе. В диалоге автосборки можно узнать минимальное число оставшихся ходов и посмотреть, как игра решает головоломку шаг за шагом.
 
 ## Фарфор и Графит
 
@@ -59,6 +59,8 @@ enoTech — логическая головоломка для Android, вдох
 Выберите то оформление, в котором вам приятнее играть.
 
 ### Скриншоты / Screenshots
+
+enoTech 1.0.0 для Android · enoTech 1.0.0 for Android
 
 #### Фарфор / Porcelain
 
@@ -75,6 +77,12 @@ enoTech — логическая головоломка для Android, вдох
 | <img src="assets/screenshots/small-graphite.webp" width="220" alt="5 × 9 — graphite"> | <img src="assets/screenshots/medium-graphite.webp" width="220" alt="6 × 11 — graphite"> | <img src="assets/screenshots/large-graphite.webp" width="220" alt="7 × 13 — graphite"> |
 | 5 × 9 · Expert | 6 × 11 · Expert | 7 × 13 · Expert |
 | <img src="assets/screenshots/smallWrap-graphite.webp" width="220" alt="5 × 9 Expert — graphite"> | <img src="assets/screenshots/mediumWrap-graphite.webp" width="220" alt="6 × 11 Expert — graphite"> | <img src="assets/screenshots/wrap-graphite.webp" width="220" alt="7 × 13 Expert — graphite"> |
+
+#### Бандит / Bandit
+
+| Настройки / Settings | Автосборка / Auto-solve |
+| :---: | :---: |
+| <img src="assets/screenshots/settings-1.0.webp" width="220" alt="Настройки enoTech 1.0.0 с Бандитом и разъёмами RJ-45"> | <img src="assets/screenshots/autosolve-1.0.webp" width="220" alt="Диалог автосборки enoTech 1.0.0 с Бандитом"> |
 
 ## Играйте где угодно
 
@@ -157,7 +165,7 @@ Two visual themes share the same soft industrial aesthetic:
 
 Choose the look that feels right for you.
 
-[View all twelve screenshots](#скриншоты--screenshots).
+[View screenshots](#скриншоты--screenshots).
 
 ### Play anywhere
 
