@@ -16,7 +16,7 @@ enoTech — логическая головоломка для Android, вдох
 Один поворот может подключить сразу несколько компьютеров, а небольшая ошибка — разорвать целую ветвь сети. Наблюдайте, как голубой сигнал проходит по кабелям и один за другим зажигаются экраны.
 
 <p align="center">
-  <img src="assets/raccoon.webp" width="640" alt="Енот соединяет кабели от серверной стойки и компьютера / A raccoon connects the cables from a server rack and a PC">
+  <img src="assets/raccoon.webp" width="480" alt="Енот соединяет кабели от серверной стойки и компьютера / A raccoon connects the cables from a server rack and a PC">
 </p>
 
 ## Как играть
