@@ -2,7 +2,7 @@
 
 ## Русский
 
-**Лицензиар:** физическое лицо, выпускающее enoTech под псевдонимом [metravolokos](https://github.com/metravolokos).
+**Лицензиар:** физическое лицо, выпускающее enoTech под псевдонимом [MetraVolokos](https://github.com/metravolokos).
 
 Эта лицензия распространяется на официальные сборки игры enoTech для Android, которые лицензиар публикует в [репозитории релизов enoTech](https://github.com/metravolokos/enoTech-releases/releases) или через авторизованные магазины приложений.
 
@@ -12,7 +12,7 @@
 
 ## English
 
-**Licensor:** the individual who publishes enoTech under the name [metravolokos](https://github.com/metravolokos).
+**Licensor:** the individual who publishes enoTech under the name [MetraVolokos](https://github.com/metravolokos).
 
 This license applies to official builds of the enoTech Android game published by the Licensor in the [enoTech releases repository](https://github.com/metravolokos/enoTech-releases/releases) or through authorized app stores.
 
